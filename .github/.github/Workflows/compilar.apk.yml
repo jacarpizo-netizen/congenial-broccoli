@@ -1,0 +1,3 @@
+git remote add origin https://ghub.com/jacarpizo-netizen/congenial-broccoli.git
+git branch -M main
+git push -u origin main
